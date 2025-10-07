@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Block non-public & error routes
+Disallow: /auth/
+Disallow: /forgot-password
+Disallow: /not-found
+
+Sitemap: https://yourdomain.com/sitemap.xml
